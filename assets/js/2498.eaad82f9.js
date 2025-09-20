@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkutcode_learn=self.webpackChunkutcode_learn||[]).push([[2498],{92498:(e,c,r)=>{r.d(c,{createArchitectureServices:()=>t.S});var t=r(73009);r(58198)}}]);
